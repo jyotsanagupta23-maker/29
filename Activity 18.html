@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tizzy Pizzy Restaurant</title>
+    <style>
+        body.dark {
+                color:  darkorchid;
+                background-color: greenyellow;
+            }
+             nav {
+        background-color: aquamarine;
+        padding: 5px;
+    }
+    ul {
+        margin: 30px;
+        padding: 50px;
+        overflow: hidden;
+    }
+    li {
+        float: bottom;
+    }
+    li a {
+        display: block;
+    }
+    li a:hover {
+        background-color: rgb(231, 101, 14);
+    }
+    </style>
+    </head>
+    <body>
+        <h2>Tizzy Pizzy Restaurant</h2>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/045/383/391/small/a-cheesy-delicious-pizza-with-tasty-pepperoni-on-a-transparent-background-png.png" alt="Pizza">
+        <h3>Other Pizza Restaurants</h3>
+        <nav>
+            <ul>
+                <li><a href="https://www.dominos.co.in/store-location/alwar">Dominos</a>
+                </li>
+                <li><a href="https://www.swiggy.com/">Swiggy</a>
+                </li>
+                <li><a href="https://www.pizzahut.co.in/">Pizza Hut</a>
+                </li>
+                <li><a href="https://www.zomato.com/">Zomato</a></li>
+            </ul>
+        </nav>
+        <button onclick="order()">Order now!</button>
+        <p id="pizzachoice"></p>
+        <div class="textEntry">Type Your Order Here<input type="text" id="name"></div>
+        <button onclick="Delivery()">Send Order</button>
+        <p id="done"></p>
+        <button onclick="us()">Contact us</button>
+        <p id="no"></p>
+        <script>
+            function order() {
+                document.body.className = "dark";
+                document.getElementById("pizzachoice").innerHTML = "Margherita, Cheese Pizza, Pepperoni, Vegetarian, Tandoori Paneer Pizza, Tandoori Paneer Pizza, Paneer Makhni Masala"
+            }
+            function Delivery() {
+                document.getElementById("done").innerHTML = "Your order will be delivered soon!"
+            }
+            function us() {
+                document.getElementById("no").innerHTML = "Mobile no. +91 785642     visit us at: www.tizzy.com"
+            }
+        </script>
+    </body>
+</html>
